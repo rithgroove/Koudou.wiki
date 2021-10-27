@@ -9,6 +9,6 @@ Currently, we envision this project to have two different plugins:
 
 In the future, we hope to have other types of plugins that can be integrated to our simulator. 
 
-##required library:
+## required library:
 1. Numpy
 2. Osmium
