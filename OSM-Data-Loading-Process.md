@@ -15,7 +15,7 @@ Load process requires the Osmium library to be installed. In this process, we us
 Information we extracted are: 
 * nodes **(Dictionary)**
 * ways **(Dictionary)**
-* bounds **BoundingBox**
+* bounds **(BoundingBox)**
 
 ## Koudou Map
 
