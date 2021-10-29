@@ -8,7 +8,7 @@ The OSM data loading process can be divided into two process:
 
 ## Load Process (OSMHander)
 
-File : osm_handler.py
+**File : osm_handler.py**
 
 Load process requires the Osmium library to be installed. In this process, we use Osmium simpleHandler to extract informations from the .osm files. 
 
