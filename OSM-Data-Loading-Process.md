@@ -6,9 +6,16 @@ The OSM data loading process can be divided into two process:
 1. converting the data to Osmium Map (Load Process)
 2. converting the data to Koudou Map (Data Cleansing, Processing, and Reconstruction)
 
-## Load Process 
+## Load Process (OSMHander)
 
-Load process requires the Osmium library to be installed. In this process, we use Osmium simpleHandler for loading osm files and generate nodes and ways. 
+File : osm_handler.py
+
+Load process requires the Osmium library to be installed. In this process, we use Osmium simpleHandler to extract informations from the .osm files. 
+
+Information we extracted are: 
+* nodes **(Dictionary)**
+* ways **(Dictionary)**
+* bounds **BoundingBox**
 
 ## Koudou Map
 
