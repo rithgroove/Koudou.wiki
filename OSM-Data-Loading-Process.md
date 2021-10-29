@@ -21,7 +21,12 @@ Information we extracted are:
 
 From the osm data, we do several steps:
 1. Road data cleansing
-* Not all Open Street Map data are connected to each other. In this process, we separate the roads into several graph and choose the graph with the highest number of nodes. This usually will indicate the main road which can be used by the agent to travel around the map.
+
+Not all Open Street Map data are connected to each other. In this process, we separate the roads into several graph and choose the graph with the highest number of nodes. This usually will indicate the main road which can be used by the agent to travel around the map. The steps are:
+* Use ways from the Open street map to build connection to one another (Function : build_node_connections, map_manager.py)
+* Separate the road and non road nodes (Function : separate_nodes, map_manager.py)
+* Do detection of disconnected roads, this is done by separating the nodes into several connected graph. the graph that have the most connected nodes is likely to be the main road (Function : clean_road, map_manager.py)
+
 2. Calculating building's connection to the road
 * Buildings in Open Street Map does not have direct connection to the road. This process consist of generating node in the centroid of the building and then connect it to the road of the building.
 3. Retagging the building
