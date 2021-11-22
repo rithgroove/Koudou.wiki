@@ -1,4 +1,4 @@
-Busines
+Business
 
 - id
 - type (restaurant etc)
