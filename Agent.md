@@ -32,3 +32,7 @@ Sequence is the a queue of the command the agents needs to execute. This sequenc
 ## Reward
 reward is a command that will be executed when the process is finished.
 (Maybe this can be a command too)
+
+## Other link
+Idea doc
+https://docs.google.com/presentation/d/1E0rlmA0MdctJTfNdIT7S7GDTB3a_e-pchPuAMAfQ8qQ/edit?usp=sharing
